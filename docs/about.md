@@ -4,6 +4,7 @@ I'm a technical writer from Maryland who specializes in software documentation. 
 
 ## Work experience
 
+- **[CloudZero](https://www.cloudzero.com){ target="_blank" rel="noopener noreferrer" } (2024-present):** Senior Technical Writer
 - **[Workato](https://www.workato.com/){ target="_blank" rel="noopener noreferrer" } (2023-2024):** Senior Technical Writer
 - **[Snyk](https://snyk.io/){ target="_blank" rel="noopener noreferrer" } (2022-2023):** Technical Writer
 - **[Fugue](https://www.fugue.co/){ target="_blank" rel="noopener noreferrer" } (2015-2022):** Senior Technical Writer
@@ -28,4 +29,4 @@ I'm a technical writer from Maryland who specializes in software documentation. 
 
 ## Organizations
 
-- [**Society for Technical Communication**](https://www.stc.org/){ target="_blank" rel="noopener noreferrer" }: Member (2022-current)
+- **Society for Technical Communication**: Member (2022-2025)
