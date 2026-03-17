@@ -67,8 +67,15 @@
 - Travis CI
 - GitHub Actions
 
+## :fontawesome-solid-robot: AI
+
+- Claude
+- ChatGPT
+- Gemini
+
 ## :octicons-video-16: Multimedia tools
 
 - Camtasia
 - Adobe InDesign
 - Photoshop
+- DaVinci Resolve

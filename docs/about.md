@@ -1,10 +1,10 @@
 # About me
 
-I'm a technical writer from Maryland who specializes in software documentation. When I'm not writing, I play video games, read, and bake a lot of banana bread.
+I'm a technical writer from Maryland who specializes in software documentation. When I'm not writing, I build keyboards, play video games, read, and bake a lot of banana bread.
 
 ## Work experience
 
-- **[CloudZero](https://www.cloudzero.com){ target="_blank" rel="noopener noreferrer" } (2024-present):** Senior Technical Writer
+- **[CloudZero](https://www.cloudzero.com){ target="_blank" rel="noopener noreferrer" } (2024-2026):** Senior Technical Writer
 - **[Workato](https://www.workato.com/){ target="_blank" rel="noopener noreferrer" } (2023-2024):** Senior Technical Writer
 - **[Snyk](https://snyk.io/){ target="_blank" rel="noopener noreferrer" } (2022-2023):** Technical Writer
 - **[Fugue](https://www.fugue.co/){ target="_blank" rel="noopener noreferrer" } (2015-2022):** Senior Technical Writer
