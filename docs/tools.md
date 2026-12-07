@@ -7,6 +7,7 @@
 - MkDocs
 - VuePress
 - Sphinx
+- Docusaurus
 - Jekyll
 
 ### Structured authoring
@@ -51,8 +52,8 @@
 
 ### Programming languages
 
-- Rego
 - Python
+- Rego
 
 ### API clients and specs
 
@@ -67,9 +68,19 @@
 - Travis CI
 - GitHub Actions
 
+### Shells
+
+- Bash
+- zsh
+
+### Policy-as-code
+
+- Open Policy Agent
+
 ## :fontawesome-solid-robot: AI
 
 - Claude
+- Claude Code
 - ChatGPT
 - Gemini
 
@@ -77,5 +88,5 @@
 
 - Camtasia
 - Adobe InDesign
-- Photoshop
+- Adobe Photoshop
 - DaVinci Resolve

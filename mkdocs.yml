@@ -7,7 +7,7 @@ nav:
       - File streaming: doc-file-streaming.md
       - Regula pre-commit hook: doc-regula-precommit-hook.md
       - Registering an application with Azure Active Directory: doc-akv-app-registration.md
-      - Example OpenAPI Documentation: doc-openapi-example.md
+      - Example OpenAPI documentation: doc-openapi-example.md
       - Repeat while loop: doc-repeat-while-loop.md
       - Debugging a rule with Regula: doc-example-debugging-rule.md
       - Data retention API: doc-embedded-api-data-retention.md
